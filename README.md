@@ -1,5 +1,9 @@
 # Hi, I'm Jousselin Miranda 👋
 
+### Connect with me
+
+💼 LinkedIn: https://www.linkedin.com/in/jousselin-miranda
+
 Welcome to my Cybersecurity Portfolio.
 
 I'm a Cybersecurity Analyst graduate with six years of experience in banking, where I developed a strong foundation in fraud prevention, risk awareness, compliance, and protecting customer information.
