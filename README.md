@@ -4,7 +4,7 @@ Welcome to my Cybersecurity Portfolio.
 
 I'm a Cybersecurity Analyst graduate with six years of experience in banking, where I developed a strong foundation in fraud prevention, risk awareness, compliance, and protecting customer information.
 
-I'm currently preparing for the CompTIA Security+ certification while building hands-on cybersecurity projects to strengthen my technical skills and transition into a SOC Analyst role.
+I'm currently preparing for the CompTIA Security+ certification while building hands-on cybersecurity projects to strengthen my technical skills and transition into a Cybersecurity Analyst or SOC Analyst role.
 
 ---
 
