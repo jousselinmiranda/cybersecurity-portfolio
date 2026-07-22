@@ -1,2 +1,48 @@
-# cybersecurity-portfolio
-Hands-on cybersecurity projects, labs, and incident investigations while transitioning from banking to cybersecurity.
+# Hi, I'm Jousselin Miranda 👋
+
+Welcome to my Cybersecurity Portfolio.
+
+I'm a Cybersecurity Analyst graduate with six years of experience in banking, where I developed a strong foundation in fraud prevention, risk awareness, compliance, and protecting customer information.
+
+I'm currently preparing for the CompTIA Security+ certification while building hands-on cybersecurity projects to strengthen my technical skills and transition into a SOC Analyst role.
+
+---
+
+## Technical Skills
+
+- Network Security
+- SIEM Fundamentals
+- Incident Response
+- Threat Detection
+- Identity & Access Management (IAM)
+- Vulnerability Management
+- Risk Management
+
+---
+
+## Currently Learning
+
+- CompTIA Security+
+- TryHackMe
+- Windows Security
+- Linux Fundamentals
+- Microsoft Defender
+- Splunk
+
+---
+
+## Projects
+
+Coming soon...
+
+✔ Phishing Email Investigation
+
+✔ Windows Event Log Analysis
+
+✔ SIEM Alert Investigation
+
+✔ Active Directory Lab
+
+✔ Network Traffic Analysis
+
+Thank you for visiting my portfolio!
